@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-12-10
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398434
 **Subject:** Consciousness Studies
@@ -232,4 +232,4 @@ Yet this power is not absolute. It requires "Enlightened Pragmatism"—a wisdom 
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *Perception Shapes Reality*. TUOS Press. [https://doi.org/10.5281/zenodo.18398434](https://doi.org/10.5281/zenodo.18398434). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
+Dion Fryson, Ph.D. (2024). *Perception Shapes Reality*. TUOS Press. [https://doi.org/10.5281/zenodo.18398434](https://doi.org/10.5281/zenodo.18398434). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
